@@ -1,4 +1,4 @@
-# five-faq-in-editor-seo-plugin افزونه سوالات متداول برای وردپرس و ووکامرس
+# افزونه سوالات متداول FAQ برای وردپرس و ووکامرس
 
 افزونهٔ متن‌باز مدیریت پرسش‌های متداول برای وردپرس و ووکامرس، با پنل فارسی و راست‌چین، سه طرح نمایش و شورت‌کد.
 
@@ -40,4 +40,3 @@ RTL-friendly FAQ plugin for WordPress and WooCommerce, with shortcodes, optional
 مشکل در Issues بنویسید. لطفاً کلید API یا اطلاعات خصوصی ارسال نکنید.
 
 **توسعه‌دهنده:** [مهدی درخشان](https://iranseo.top)  
-**مجوز:** [LICENSE.txt](LICENSE.txt)
